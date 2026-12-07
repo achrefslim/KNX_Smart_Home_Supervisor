@@ -1,0 +1,2775 @@
+{
+ "projects": [
+  {
+   "name": "SP1_Eclairage_Ligne_1.1",
+   "source": "ETS (direct)",
+   "devices": [
+    {
+     "pa": "1.1.0",
+     "name": "Routeur IP - Coupleur ligne 1.1 Eclairage",
+     "line_name": "Ligne 1.1 - Eclairage",
+     "room": "Tableau electrique",
+     "product": "MTN6500-0103",
+     "objects": []
+    },
+    {
+     "pa": "1.1.1",
+     "name": "Interface 8 boutons-poussoirs - Commandes eclairage",
+     "line_name": "Ligne 1.1 - Eclairage",
+     "room": "Sejour",
+     "product": "MTN6002-0008S",
+     "objects": [
+      {
+       "text": "Canal 1 Cuisine plafonnier",
+       "func": "Switch status",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "1/0/1"
+       ]
+      },
+      {
+       "text": "Canal 1 Cuisine plafonnier",
+       "func": "Switch",
+       "flags": "RTU",
+       "send": "1/0/0",
+       "links": [
+        "1/0/0"
+       ]
+      },
+      {
+       "text": "Canal 2 Cuisine plan de travail",
+       "func": "Switch status",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "1/0/3"
+       ]
+      },
+      {
+       "text": "Canal 2 Cuisine plan de travail",
+       "func": "Switch",
+       "flags": "RTU",
+       "send": "1/0/2",
+       "links": [
+        "1/0/2"
+       ]
+      },
+      {
+       "text": "Canal 4 Sejour appliques",
+       "func": "Switch status",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "1/2/6"
+       ]
+      },
+      {
+       "text": "Canal 4 Sejour appliques",
+       "func": "Switch",
+       "flags": "RTU",
+       "send": "1/2/5",
+       "links": [
+        "1/2/5"
+       ]
+      },
+      {
+       "text": "Canal 6 Chambre chevets",
+       "func": "Switch status",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "1/3/6"
+       ]
+      },
+      {
+       "text": "Canal 6 Chambre chevets",
+       "func": "Switch",
+       "flags": "RTU",
+       "send": "1/3/5",
+       "links": [
+        "1/3/5"
+       ]
+      },
+      {
+       "text": "Canal 7 Veranda eclairage exterieur",
+       "func": "Switch status",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "1/4/1"
+       ]
+      },
+      {
+       "text": "Canal 7 Veranda eclairage exterieur",
+       "func": "Switch",
+       "flags": "RTU",
+       "send": "1/4/0",
+       "links": [
+        "1/4/0"
+       ]
+      },
+      {
+       "text": "Canal 8 Tout eteint (entree)",
+       "func": "Switch",
+       "flags": "RTU",
+       "send": "0/0/1",
+       "links": [
+        "0/0/1"
+       ]
+      },
+      {
+       "text": "Canal 3 Sejour plafonnier variation",
+       "func": "Dimming",
+       "flags": "RTU",
+       "send": "1/2/2",
+       "links": [
+        "1/2/2"
+       ]
+      },
+      {
+       "text": "Canal 3 Sejour plafonnier variation",
+       "func": "Switch",
+       "flags": "RTU",
+       "send": "1/2/0",
+       "links": [
+        "1/2/0"
+       ]
+      },
+      {
+       "text": "Canal 3 Sejour plafonnier variation",
+       "func": "Switch status",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "1/2/1"
+       ]
+      },
+      {
+       "text": "Canal 5 Chambre plafonnier variation",
+       "func": "Dimming",
+       "flags": "RTU",
+       "send": "1/3/2",
+       "links": [
+        "1/3/2"
+       ]
+      },
+      {
+       "text": "Canal 5 Chambre plafonnier variation",
+       "func": "Switch",
+       "flags": "RTU",
+       "send": "1/3/0",
+       "links": [
+        "1/3/0"
+       ]
+      },
+      {
+       "text": "Canal 5 Chambre plafonnier variation",
+       "func": "Switch status",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "1/3/1"
+       ]
+      }
+     ]
+    },
+    {
+     "pa": "1.1.2",
+     "name": "Actionneur 8 sorties - Eclairage TOR",
+     "line_name": "Ligne 1.1 - Eclairage",
+     "room": "Tableau electrique",
+     "product": "MTN6700-0308",
+     "objects": [
+      {
+       "text": "1: Switching ",
+       "func": "Switch",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/0/0",
+        "0/0/1"
+       ]
+      },
+      {
+       "text": "1: Switching ",
+       "func": "Response the switch status",
+       "flags": "RT",
+       "send": "1/0/1",
+       "links": [
+        "1/0/1"
+       ]
+      },
+      {
+       "text": "2: Switching ",
+       "func": "Switch",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/0/2",
+        "0/0/1"
+       ]
+      },
+      {
+       "text": "2: Switching ",
+       "func": "Response the switch status",
+       "flags": "RT",
+       "send": "1/0/3",
+       "links": [
+        "1/0/3"
+       ]
+      },
+      {
+       "text": "3: Switching ",
+       "func": "Switch",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/1/0",
+        "0/0/1"
+       ]
+      },
+      {
+       "text": "3: Switching ",
+       "func": "Response the switch status",
+       "flags": "RT",
+       "send": "1/1/1",
+       "links": [
+        "1/1/1"
+       ]
+      },
+      {
+       "text": "4: Switching ",
+       "func": "Switch",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/1/2",
+        "0/0/1"
+       ]
+      },
+      {
+       "text": "4: Switching ",
+       "func": "Response the switch status",
+       "flags": "RT",
+       "send": "1/1/3",
+       "links": [
+        "1/1/3"
+       ]
+      },
+      {
+       "text": "5: Switching ",
+       "func": "Switch",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/2/5",
+        "0/0/1"
+       ]
+      },
+      {
+       "text": "5: Switching ",
+       "func": "Response the switch status",
+       "flags": "RT",
+       "send": "1/2/6",
+       "links": [
+        "1/2/6"
+       ]
+      },
+      {
+       "text": "6: Switching ",
+       "func": "Switch",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/3/5",
+        "0/0/1"
+       ]
+      },
+      {
+       "text": "6: Switching ",
+       "func": "Response the switch status",
+       "flags": "RT",
+       "send": "1/3/6",
+       "links": [
+        "1/3/6"
+       ]
+      },
+      {
+       "text": "7: Switching ",
+       "func": "Switch",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/4/0",
+        "0/0/1"
+       ]
+      },
+      {
+       "text": "7: Switching ",
+       "func": "Response the switch status",
+       "flags": "RT",
+       "send": "1/4/1",
+       "links": [
+        "1/4/1"
+       ]
+      }
+     ]
+    },
+    {
+     "pa": "1.1.11",
+     "name": "Detecteur de presence Mini - Toilettes",
+     "line_name": "Ligne 1.1 - Eclairage",
+     "room": "Toilettes / Salle d'eau",
+     "product": "MTN6303-0019",
+     "objects": [
+      {
+       "text": "Light 1",
+       "func": "Switch output",
+       "flags": "RWT",
+       "send": "1/1/0",
+       "links": [
+        "1/1/0"
+       ]
+      }
+     ]
+    },
+    {
+     "pa": "1.1.12",
+     "name": "Variateur universel 2 voies - Sejour / Chambre",
+     "line_name": "Ligne 1.1 - Eclairage",
+     "room": "Tableau electrique",
+     "product": "MTN6710-0102",
+     "objects": [
+      {
+       "text": "Sortie maître 1 ",
+       "func": "Switch",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "0/0/1",
+        "1/2/0"
+       ]
+      },
+      {
+       "text": "Sortie maître 1 ",
+       "func": "Dimming",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/2/2"
+       ]
+      },
+      {
+       "text": "Sortie maître 1 ",
+       "func": "Value",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/2/3"
+       ]
+      },
+      {
+       "text": "Sortie maître 1 ",
+       "func": "Feedback switch",
+       "flags": "RT",
+       "send": "1/2/1",
+       "links": [
+        "1/2/1"
+       ]
+      },
+      {
+       "text": "Sortie maître 1 ",
+       "func": "Feedback value",
+       "flags": "RT",
+       "send": "1/2/4",
+       "links": [
+        "1/2/4"
+       ]
+      },
+      {
+       "text": "Sortie maître 2 ",
+       "func": "Switch",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/3/0",
+        "0/0/1"
+       ]
+      },
+      {
+       "text": "Sortie maître 2 ",
+       "func": "Dimming",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/3/2"
+       ]
+      },
+      {
+       "text": "Sortie maître 2 ",
+       "func": "Value",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/3/3"
+       ]
+      },
+      {
+       "text": "Sortie maître 2 ",
+       "func": "Feedback switch",
+       "flags": "RT",
+       "send": "1/3/1",
+       "links": [
+        "1/3/1"
+       ]
+      },
+      {
+       "text": "Sortie maître 2 ",
+       "func": "Feedback value",
+       "flags": "RT",
+       "send": "1/3/4",
+       "links": [
+        "1/3/4"
+       ]
+      }
+     ]
+    }
+   ],
+   "gas": [
+    {
+     "ga": "0/0/1",
+     "name": "Tout éteint",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "0/0/2",
+     "name": "Tous volets Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "0/0/3",
+     "name": "Tous volets Stop",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "0/0/4",
+     "name": "Scène maison (Arrivée/Départ/Nuit)",
+     "dpt": "DPST-17-1"
+    },
+    {
+     "ga": "0/0/5",
+     "name": "Mode HVAC maison",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "0/0/6",
+     "name": "Présence séjour",
+     "dpt": "DPST-1-18"
+    },
+    {
+     "ga": "0/1/1",
+     "name": "Contact porte-fenêtre séjour",
+     "dpt": "DPST-1-19"
+    },
+    {
+     "ga": "0/1/2",
+     "name": "Contact fenêtre chambre",
+     "dpt": "DPST-1-19"
+    },
+    {
+     "ga": "0/1/3",
+     "name": "Luminosité séjour",
+     "dpt": "DPST-9-4"
+    },
+    {
+     "ga": "1/0/0",
+     "name": "Cuisine plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/0/1",
+     "name": "Cuisine plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/0/2",
+     "name": "Cuisine plan de travail ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/0/3",
+     "name": "Cuisine plan de travail état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/0",
+     "name": "Toilettes plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/1",
+     "name": "Toilettes plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/2",
+     "name": "Toilettes miroir ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/3",
+     "name": "Toilettes miroir état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/0",
+     "name": "Séjour plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/1",
+     "name": "Séjour plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/2",
+     "name": "Séjour plafonnier variation",
+     "dpt": "DPST-3-7"
+    },
+    {
+     "ga": "1/2/3",
+     "name": "Séjour plafonnier valeur %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/2/4",
+     "name": "Séjour plafonnier état valeur",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/2/5",
+     "name": "Séjour appliques ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/6",
+     "name": "Séjour appliques état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/0",
+     "name": "Chambre plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/1",
+     "name": "Chambre plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/2",
+     "name": "Chambre plafonnier variation",
+     "dpt": "DPST-3-7"
+    },
+    {
+     "ga": "1/3/3",
+     "name": "Chambre plafonnier valeur %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/3/4",
+     "name": "Chambre plafonnier état valeur",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/3/5",
+     "name": "Chambre chevets ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/6",
+     "name": "Chambre chevets état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/4/0",
+     "name": "Véranda éclairage extérieur ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/4/1",
+     "name": "Véranda éclairage extérieur état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "2/0/0",
+     "name": "Cuisine volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/0/1",
+     "name": "Cuisine volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/0/2",
+     "name": "Cuisine volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/0/3",
+     "name": "Cuisine volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/1/0",
+     "name": "Toilettes volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/1/1",
+     "name": "Toilettes volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/1/2",
+     "name": "Toilettes volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/1/3",
+     "name": "Toilettes volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/2/0",
+     "name": "Séjour Ouest volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/2/1",
+     "name": "Séjour Ouest volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/2/2",
+     "name": "Séjour Ouest volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/2/3",
+     "name": "Séjour Ouest volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/3/0",
+     "name": "Séjour Sud volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/3/1",
+     "name": "Séjour Sud volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/3/2",
+     "name": "Séjour Sud volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/3/3",
+     "name": "Séjour Sud volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/4/0",
+     "name": "Chambre volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/4/1",
+     "name": "Chambre volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/4/2",
+     "name": "Chambre volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/4/3",
+     "name": "Chambre volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/0/0",
+     "name": "Séjour température mesurée",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/0/1",
+     "name": "Séjour consigne de base",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/0/2",
+     "name": "Séjour consigne actuelle",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/0/3",
+     "name": "Séjour grandeur de commande vanne",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/0/4",
+     "name": "Séjour mode HVAC",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "3/1/0",
+     "name": "Chambre température mesurée",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/1/1",
+     "name": "Chambre consigne de base",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/1/2",
+     "name": "Chambre consigne actuelle",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/1/3",
+     "name": "Chambre grandeur de commande vanne",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/1/4",
+     "name": "Chambre mode HVAC",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "3/2/0",
+     "name": "Salle d'eau température mesurée",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/2/1",
+     "name": "Salle d'eau consigne de base",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/2/2",
+     "name": "Salle d'eau consigne actuelle",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/2/3",
+     "name": "Salle d'eau grandeur de commande vanne",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/2/4",
+     "name": "Salle d'eau mode HVAC",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "4/0/0",
+     "name": "Prise commandée véranda ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "4/0/1",
+     "name": "Prise commandée véranda état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "4/0/2",
+     "name": "VMC salle d'eau ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "4/0/3",
+     "name": "VMC salle d'eau état",
+     "dpt": "DPST-1-1"
+    }
+   ]
+  },
+  {
+   "name": "SP2_Volets_Ligne_1.2",
+   "source": "ETS (direct)",
+   "devices": [
+    {
+     "pa": "1.2.0",
+     "name": "Routeur IP - Coupleur ligne 1.2 Volets",
+     "line_name": "Ligne 1.2 - Volets roulants",
+     "room": "Tableau electrique",
+     "product": "MTN6500-0103",
+     "objects": []
+    },
+    {
+     "pa": "1.2.9",
+     "name": "Actionneur commutation/volets 8 voies - 4 volets",
+     "line_name": "Ligne 1.2 - Volets roulants",
+     "room": "Tableau electrique",
+     "product": "MTN6705-0008",
+     "objects": [
+      {
+       "text": "Sortie maître 3+4 ",
+       "func": "Feedback for height",
+       "flags": "RT",
+       "send": "2/2/3",
+       "links": [
+        "2/2/3"
+       ]
+      },
+      {
+       "text": "Sortie maître 3+4 ",
+       "func": "Height position in manual mode",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "2/2/2"
+       ]
+      },
+      {
+       "text": "Sortie maître 3+4 ",
+       "func": "Stop in manual mode",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "2/2/1",
+        "0/0/3"
+       ]
+      },
+      {
+       "text": "Sortie maître 3+4 ",
+       "func": "Movement in manual mode",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "2/2/0",
+        "0/0/2"
+       ]
+      },
+      {
+       "text": "Sortie maître 5+6 ",
+       "func": "Feedback for height",
+       "flags": "RT",
+       "send": "2/3/3",
+       "links": [
+        "2/3/3"
+       ]
+      },
+      {
+       "text": "Sortie maître 5+6 ",
+       "func": "Height position in manual mode",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "2/3/2"
+       ]
+      },
+      {
+       "text": "Sortie maître 5+6 ",
+       "func": "Stop in manual mode",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "2/3/1",
+        "0/0/3"
+       ]
+      },
+      {
+       "text": "Sortie maître 5+6 ",
+       "func": "Movement in manual mode",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "2/3/0",
+        "0/0/2"
+       ]
+      },
+      {
+       "text": "Sortie maître 7+8 ",
+       "func": "Feedback for height",
+       "flags": "RT",
+       "send": "2/4/3",
+       "links": [
+        "2/4/3"
+       ]
+      },
+      {
+       "text": "Sortie maître 7+8 ",
+       "func": "Height position in manual mode",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "2/4/2"
+       ]
+      },
+      {
+       "text": "Sortie maître 7+8 ",
+       "func": "Stop in manual mode",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "2/4/1",
+        "0/0/3"
+       ]
+      },
+      {
+       "text": "Sortie maître 7+8 ",
+       "func": "Movement in manual mode",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "2/4/0",
+        "0/0/2"
+       ]
+      },
+      {
+       "text": "Sortie maître 1+2 ",
+       "func": "Movement in manual mode",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "2/0/0",
+        "0/0/2"
+       ]
+      },
+      {
+       "text": "Sortie maître 1+2 ",
+       "func": "Stop in manual mode",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "2/0/1",
+        "0/0/3"
+       ]
+      },
+      {
+       "text": "Sortie maître 1+2 ",
+       "func": "Height position in manual mode",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "2/0/2"
+       ]
+      },
+      {
+       "text": "Sortie maître 1+2 ",
+       "func": "Feedback for height",
+       "flags": "RT",
+       "send": "2/0/3",
+       "links": [
+        "2/0/3"
+       ]
+      }
+     ]
+    },
+    {
+     "pa": "1.2.10",
+     "name": "Actionneur encastre volet/commutation 2 voies + 3 entrees - Salle d'eau",
+     "line_name": "Ligne 1.2 - Volets roulants",
+     "room": "Toilettes / Salle d'eau",
+     "product": "MTN6003-0012",
+     "objects": [
+      {
+       "text": "Store 1 + 2 (Toilettes volet) - Entrée",
+       "func": "Long-time operation",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "2/1/0",
+        "0/0/2"
+       ]
+      },
+      {
+       "text": "Store 1 + 2 (Toilettes volet) - Entrée",
+       "func": "Short time operation",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "2/1/1",
+        "0/0/3"
+       ]
+      },
+      {
+       "text": "Entrée 3 (...) - Sortie",
+       "func": "Switching",
+       "flags": "TU",
+       "send": "1/1/2",
+       "links": [
+        "1/1/2"
+       ]
+      },
+      {
+       "text": "Entrée 3 (...) - Entrée",
+       "func": "Switching feedback",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "1/1/3"
+       ]
+      },
+      {
+       "text": "Store 1 + 2 (Toilettes volet) - Entrée",
+       "func": "Position shutter/awning",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "2/1/2"
+       ]
+      },
+      {
+       "text": "Store 1 + 2 (Toilettes volet) - Sortie",
+       "func": "Shutter/awning position feedback",
+       "flags": "RTU",
+       "send": "2/1/3",
+       "links": [
+        "2/1/3"
+       ]
+      }
+     ]
+    },
+    {
+     "pa": "1.2.11",
+     "name": "Interface 8 boutons-poussoirs - Commandes volets",
+     "line_name": "Ligne 1.2 - Volets roulants",
+     "room": "Sejour",
+     "product": "MTN6002-0008S",
+     "objects": [
+      {
+       "text": "Canal 1 Cuisine volet",
+       "func": "Stop/Step",
+       "flags": "RTU",
+       "send": "2/0/1",
+       "links": [
+        "2/0/1"
+       ]
+      },
+      {
+       "text": "Canal 1 Cuisine volet",
+       "func": "Movement",
+       "flags": "RWTU",
+       "send": "2/0/0",
+       "links": [
+        "2/0/0"
+       ]
+      },
+      {
+       "text": "Canal 2 Sejour Ouest volet",
+       "func": "Stop/Step",
+       "flags": "RTU",
+       "send": "2/2/1",
+       "links": [
+        "2/2/1"
+       ]
+      },
+      {
+       "text": "Canal 2 Sejour Ouest volet",
+       "func": "Movement",
+       "flags": "RWTU",
+       "send": "2/2/0",
+       "links": [
+        "2/2/0"
+       ]
+      },
+      {
+       "text": "Canal 3 Sejour Sud volet",
+       "func": "Stop/Step",
+       "flags": "RTU",
+       "send": "2/3/1",
+       "links": [
+        "2/3/1"
+       ]
+      },
+      {
+       "text": "Canal 3 Sejour Sud volet",
+       "func": "Movement",
+       "flags": "RWTU",
+       "send": "2/3/0",
+       "links": [
+        "2/3/0"
+       ]
+      },
+      {
+       "text": "Canal 4 Chambre volet",
+       "func": "Stop/Step",
+       "flags": "RTU",
+       "send": "2/4/1",
+       "links": [
+        "2/4/1"
+       ]
+      },
+      {
+       "text": "Canal 4 Chambre volet",
+       "func": "Movement",
+       "flags": "RWTU",
+       "send": "2/4/0",
+       "links": [
+        "2/4/0"
+       ]
+      },
+      {
+       "text": "Canal 5 Tous volets (centrale)",
+       "func": "Stop/Step",
+       "flags": "RTU",
+       "send": "0/0/3",
+       "links": [
+        "0/0/3"
+       ]
+      },
+      {
+       "text": "Canal 5 Tous volets (centrale)",
+       "func": "Movement",
+       "flags": "RWTU",
+       "send": "0/0/2",
+       "links": [
+        "0/0/2"
+       ]
+      },
+      {
+       "text": "Canal 6 Toilettes volet",
+       "func": "Stop/Step",
+       "flags": "RTU",
+       "send": "2/1/1",
+       "links": [
+        "2/1/1"
+       ]
+      },
+      {
+       "text": "Canal 6 Toilettes volet",
+       "func": "Movement",
+       "flags": "RWTU",
+       "send": "2/1/0",
+       "links": [
+        "2/1/0"
+       ]
+      }
+     ]
+    }
+   ],
+   "gas": [
+    {
+     "ga": "0/0/1",
+     "name": "Tout éteint",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "0/0/2",
+     "name": "Tous volets Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "0/0/3",
+     "name": "Tous volets Stop",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "0/0/4",
+     "name": "Scène maison (Arrivée/Départ/Nuit)",
+     "dpt": "DPST-17-1"
+    },
+    {
+     "ga": "0/0/5",
+     "name": "Mode HVAC maison",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "0/0/6",
+     "name": "Présence séjour",
+     "dpt": "DPST-1-18"
+    },
+    {
+     "ga": "0/1/1",
+     "name": "Contact porte-fenêtre séjour",
+     "dpt": "DPST-1-19"
+    },
+    {
+     "ga": "0/1/2",
+     "name": "Contact fenêtre chambre",
+     "dpt": "DPST-1-19"
+    },
+    {
+     "ga": "0/1/3",
+     "name": "Luminosité séjour",
+     "dpt": "DPST-9-4"
+    },
+    {
+     "ga": "1/0/0",
+     "name": "Cuisine plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/0/1",
+     "name": "Cuisine plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/0/2",
+     "name": "Cuisine plan de travail ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/0/3",
+     "name": "Cuisine plan de travail état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/0",
+     "name": "Toilettes plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/1",
+     "name": "Toilettes plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/2",
+     "name": "Toilettes miroir ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/3",
+     "name": "Toilettes miroir état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/0",
+     "name": "Séjour plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/1",
+     "name": "Séjour plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/2",
+     "name": "Séjour plafonnier variation",
+     "dpt": "DPST-3-7"
+    },
+    {
+     "ga": "1/2/3",
+     "name": "Séjour plafonnier valeur %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/2/4",
+     "name": "Séjour plafonnier état valeur",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/2/5",
+     "name": "Séjour appliques ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/6",
+     "name": "Séjour appliques état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/0",
+     "name": "Chambre plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/1",
+     "name": "Chambre plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/2",
+     "name": "Chambre plafonnier variation",
+     "dpt": "DPST-3-7"
+    },
+    {
+     "ga": "1/3/3",
+     "name": "Chambre plafonnier valeur %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/3/4",
+     "name": "Chambre plafonnier état valeur",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/3/5",
+     "name": "Chambre chevets ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/6",
+     "name": "Chambre chevets état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/4/0",
+     "name": "Véranda éclairage extérieur ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/4/1",
+     "name": "Véranda éclairage extérieur état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "2/0/0",
+     "name": "Cuisine volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/0/1",
+     "name": "Cuisine volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/0/2",
+     "name": "Cuisine volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/0/3",
+     "name": "Cuisine volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/1/0",
+     "name": "Toilettes volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/1/1",
+     "name": "Toilettes volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/1/2",
+     "name": "Toilettes volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/1/3",
+     "name": "Toilettes volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/2/0",
+     "name": "Séjour Ouest volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/2/1",
+     "name": "Séjour Ouest volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/2/2",
+     "name": "Séjour Ouest volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/2/3",
+     "name": "Séjour Ouest volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/3/0",
+     "name": "Séjour Sud volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/3/1",
+     "name": "Séjour Sud volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/3/2",
+     "name": "Séjour Sud volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/3/3",
+     "name": "Séjour Sud volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/4/0",
+     "name": "Chambre volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/4/1",
+     "name": "Chambre volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/4/2",
+     "name": "Chambre volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/4/3",
+     "name": "Chambre volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/0/0",
+     "name": "Séjour température mesurée",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/0/1",
+     "name": "Séjour consigne de base",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/0/2",
+     "name": "Séjour consigne actuelle",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/0/3",
+     "name": "Séjour grandeur de commande vanne",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/0/4",
+     "name": "Séjour mode HVAC",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "3/1/0",
+     "name": "Chambre température mesurée",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/1/1",
+     "name": "Chambre consigne de base",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/1/2",
+     "name": "Chambre consigne actuelle",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/1/3",
+     "name": "Chambre grandeur de commande vanne",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/1/4",
+     "name": "Chambre mode HVAC",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "3/2/0",
+     "name": "Salle d'eau température mesurée",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/2/1",
+     "name": "Salle d'eau consigne de base",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/2/2",
+     "name": "Salle d'eau consigne actuelle",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/2/3",
+     "name": "Salle d'eau grandeur de commande vanne",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/2/4",
+     "name": "Salle d'eau mode HVAC",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "4/0/0",
+     "name": "Prise commandée véranda ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "4/0/1",
+     "name": "Prise commandée véranda état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "4/0/2",
+     "name": "VMC salle d'eau ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "4/0/3",
+     "name": "VMC salle d'eau état",
+     "dpt": "DPST-1-1"
+    }
+   ]
+  },
+  {
+   "name": "SP3_Chauffage_Ligne_1.3",
+   "source": "ETS (direct)",
+   "devices": [
+    {
+     "pa": "1.3.0",
+     "name": "Routeur IP - Coupleur ligne 1.3 Chauffage",
+     "line_name": "Ligne 1.3 - Chauffage",
+     "room": "Tableau electrique",
+     "product": "MTN6500-0103",
+     "objects": []
+    },
+    {
+     "pa": "1.3.1",
+     "name": "Bouton-poussoir Pro T + thermostat - Sejour",
+     "line_name": "Ligne 1.3 - Chauffage",
+     "room": "Sejour",
+     "product": "MTN6185-0xxx",
+     "objects": [
+      {
+       "text": "Switch object",
+       "func": "Function 1",
+       "flags": "WT",
+       "send": "1/2/0",
+       "links": [
+        "1/2/0",
+        "1/2/1"
+       ]
+      },
+      {
+       "text": "Status feedback object",
+       "func": "Function 1",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/2/1"
+       ]
+      },
+      {
+       "text": "Actual temperature Celsius 2B",
+       "func": "Temperature sensor",
+       "flags": "RT",
+       "send": "3/0/0",
+       "links": [
+        "3/0/0"
+       ]
+      }
+     ]
+    },
+    {
+     "pa": "1.3.2",
+     "name": "Bouton-poussoir Pro T + thermostat - Chambre",
+     "line_name": "Ligne 1.3 - Chauffage",
+     "room": "Chambre",
+     "product": "MTN6185-0xxx",
+     "objects": [
+      {
+       "text": "Switch object",
+       "func": "Function 1",
+       "flags": "WT",
+       "send": "1/3/5",
+       "links": [
+        "1/3/5",
+        "1/3/6"
+       ]
+      },
+      {
+       "text": "Status feedback object",
+       "func": "Function 1",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/3/6"
+       ]
+      },
+      {
+       "text": "Actual temperature Celsius 2B",
+       "func": "Temperature sensor",
+       "flags": "RT",
+       "send": "3/1/0",
+       "links": [
+        "3/1/0"
+       ]
+      }
+     ]
+    },
+    {
+     "pa": "1.3.3",
+     "name": "Bouton-poussoir Pro T + thermostat - Salle d'eau",
+     "line_name": "Ligne 1.3 - Chauffage",
+     "room": "Toilettes / Salle d'eau",
+     "product": "MTN6185-0xxx",
+     "objects": [
+      {
+       "text": "Switch object",
+       "func": "Function 1",
+       "flags": "WT",
+       "send": "1/1/2",
+       "links": [
+        "1/1/2",
+        "1/1/3"
+       ]
+      },
+      {
+       "text": "Status feedback object",
+       "func": "Function 1",
+       "flags": "W",
+       "send": null,
+       "links": [
+        "1/1/3"
+       ]
+      },
+      {
+       "text": "Actual temperature Celsius 2B",
+       "func": "Temperature sensor",
+       "flags": "RT",
+       "send": "3/2/0",
+       "links": [
+        "3/2/0"
+       ]
+      }
+     ]
+    },
+    {
+     "pa": "1.3.4",
+     "name": "Controleur de vannes 6 voies - Radiateurs",
+     "line_name": "Ligne 1.3 - Chauffage",
+     "room": "Tableau electrique",
+     "product": "MTN6730-0002",
+     "objects": [
+      {
+       "text": "Sortie de valve 1 (Sejour radiateur) - Entrée",
+       "func": "Command value",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "3/0/3"
+       ]
+      },
+      {
+       "text": "Sortie de valve 2 (Chambre radiateur) - Entrée",
+       "func": "Command value",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "3/1/3"
+       ]
+      },
+      {
+       "text": "Sortie de valve 3 (Cuisine radiateur (s) - Entrée",
+       "func": "Command value",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "3/0/3"
+       ]
+      },
+      {
+       "text": "Sortie de valve 4 (Salle d'eau radiat.) - Entrée",
+       "func": "Command value",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "3/2/3"
+       ]
+      },
+      {
+       "text": "Régulateur 1 (Sejour (+ Cuisine)) - Sortie",
+       "func": "Command value for heating",
+       "flags": "TU",
+       "send": "3/0/3",
+       "links": [
+        "3/0/3"
+       ]
+      },
+      {
+       "text": "Régulateur 1 (Sejour (+ Cuisine)) - Entrée",
+       "func": "Operating mode forced-control",
+       "flags": "WTU",
+       "send": "3/0/4",
+       "links": [
+        "3/0/4",
+        "0/0/5"
+       ]
+      },
+      {
+       "text": "Régulateur 1 (Sejour (+ Cuisine)) - Entrée",
+       "func": "Windows status",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "0/1/1"
+       ]
+      },
+      {
+       "text": "Régulateur 1 (Sejour (+ Cuisine)) - Entrée",
+       "func": "Received temperature 1 (temperature sensor 1)",
+       "flags": "WTU",
+       "send": "3/0/0",
+       "links": [
+        "3/0/0"
+       ]
+      },
+      {
+       "text": "Régulateur 1 (Sejour (+ Cuisine)) - Entrée",
+       "func": "Basic setpoint",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "3/0/1"
+       ]
+      },
+      {
+       "text": "Régulateur 1 (Sejour (+ Cuisine)) - Sortie",
+       "func": "Set temperature",
+       "flags": "RTU",
+       "send": "3/0/2",
+       "links": [
+        "3/0/2"
+       ]
+      },
+      {
+       "text": "Régulateur 1 (Sejour (+ Cuisine)) - Entrée",
+       "func": "Presence button",
+       "flags": "WTU",
+       "send": "0/0/6",
+       "links": [
+        "0/0/6"
+       ]
+      },
+      {
+       "text": "Régulateur 2 (Chambre) - Sortie",
+       "func": "Command value for heating",
+       "flags": "TU",
+       "send": "3/1/3",
+       "links": [
+        "3/1/3"
+       ]
+      },
+      {
+       "text": "Régulateur 2 (Chambre) - Entrée",
+       "func": "Operating mode forced-control",
+       "flags": "WTU",
+       "send": "3/1/4",
+       "links": [
+        "3/1/4",
+        "0/0/5"
+       ]
+      },
+      {
+       "text": "Régulateur 2 (Chambre) - Entrée",
+       "func": "Windows status",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "0/1/2"
+       ]
+      },
+      {
+       "text": "Régulateur 2 (Chambre) - Entrée",
+       "func": "Received temperature 1 (temperature sensor 1)",
+       "flags": "WTU",
+       "send": "3/1/0",
+       "links": [
+        "3/1/0"
+       ]
+      },
+      {
+       "text": "Régulateur 2 (Chambre) - Entrée",
+       "func": "Basic setpoint",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "3/1/1"
+       ]
+      },
+      {
+       "text": "Régulateur 2 (Chambre) - Sortie",
+       "func": "Set temperature",
+       "flags": "RTU",
+       "send": "3/1/2",
+       "links": [
+        "3/1/2"
+       ]
+      },
+      {
+       "text": "Régulateur 3 (Salle d'eau) - Sortie",
+       "func": "Command value for heating",
+       "flags": "TU",
+       "send": "3/2/3",
+       "links": [
+        "3/2/3"
+       ]
+      },
+      {
+       "text": "Régulateur 3 (Salle d'eau) - Entrée",
+       "func": "Operating mode forced-control",
+       "flags": "WTU",
+       "send": "3/2/4",
+       "links": [
+        "3/2/4",
+        "0/0/5"
+       ]
+      },
+      {
+       "text": "Régulateur 3 (Salle d'eau) - Entrée",
+       "func": "Received temperature 1 (temperature sensor 1)",
+       "flags": "WTU",
+       "send": "3/2/0",
+       "links": [
+        "3/2/0"
+       ]
+      },
+      {
+       "text": "Régulateur 3 (Salle d'eau) - Entrée",
+       "func": "Basic setpoint",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "3/2/1"
+       ]
+      },
+      {
+       "text": "Régulateur 3 (Salle d'eau) - Sortie",
+       "func": "Set temperature",
+       "flags": "RTU",
+       "send": "3/2/2",
+       "links": [
+        "3/2/2"
+       ]
+      }
+     ]
+    }
+   ],
+   "gas": [
+    {
+     "ga": "0/0/1",
+     "name": "Tout éteint",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "0/0/2",
+     "name": "Tous volets Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "0/0/3",
+     "name": "Tous volets Stop",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "0/0/4",
+     "name": "Scène maison (Arrivée/Départ/Nuit)",
+     "dpt": "DPST-17-1"
+    },
+    {
+     "ga": "0/0/5",
+     "name": "Mode HVAC maison",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "0/0/6",
+     "name": "Présence séjour",
+     "dpt": "DPST-1-18"
+    },
+    {
+     "ga": "0/1/1",
+     "name": "Contact porte-fenêtre séjour",
+     "dpt": "DPST-1-19"
+    },
+    {
+     "ga": "0/1/2",
+     "name": "Contact fenêtre chambre",
+     "dpt": "DPST-1-19"
+    },
+    {
+     "ga": "0/1/3",
+     "name": "Luminosité séjour",
+     "dpt": "DPST-9-4"
+    },
+    {
+     "ga": "1/0/0",
+     "name": "Cuisine plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/0/1",
+     "name": "Cuisine plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/0/2",
+     "name": "Cuisine plan de travail ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/0/3",
+     "name": "Cuisine plan de travail état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/0",
+     "name": "Toilettes plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/1",
+     "name": "Toilettes plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/2",
+     "name": "Toilettes miroir ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/3",
+     "name": "Toilettes miroir état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/0",
+     "name": "Séjour plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/1",
+     "name": "Séjour plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/2",
+     "name": "Séjour plafonnier variation",
+     "dpt": "DPST-3-7"
+    },
+    {
+     "ga": "1/2/3",
+     "name": "Séjour plafonnier valeur %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/2/4",
+     "name": "Séjour plafonnier état valeur",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/2/5",
+     "name": "Séjour appliques ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/6",
+     "name": "Séjour appliques état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/0",
+     "name": "Chambre plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/1",
+     "name": "Chambre plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/2",
+     "name": "Chambre plafonnier variation",
+     "dpt": "DPST-3-7"
+    },
+    {
+     "ga": "1/3/3",
+     "name": "Chambre plafonnier valeur %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/3/4",
+     "name": "Chambre plafonnier état valeur",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/3/5",
+     "name": "Chambre chevets ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/6",
+     "name": "Chambre chevets état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/4/0",
+     "name": "Véranda éclairage extérieur ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/4/1",
+     "name": "Véranda éclairage extérieur état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "2/0/0",
+     "name": "Cuisine volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/0/1",
+     "name": "Cuisine volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/0/2",
+     "name": "Cuisine volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/0/3",
+     "name": "Cuisine volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/1/0",
+     "name": "Toilettes volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/1/1",
+     "name": "Toilettes volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/1/2",
+     "name": "Toilettes volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/1/3",
+     "name": "Toilettes volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/2/0",
+     "name": "Séjour Ouest volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/2/1",
+     "name": "Séjour Ouest volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/2/2",
+     "name": "Séjour Ouest volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/2/3",
+     "name": "Séjour Ouest volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/3/0",
+     "name": "Séjour Sud volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/3/1",
+     "name": "Séjour Sud volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/3/2",
+     "name": "Séjour Sud volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/3/3",
+     "name": "Séjour Sud volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/4/0",
+     "name": "Chambre volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/4/1",
+     "name": "Chambre volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/4/2",
+     "name": "Chambre volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/4/3",
+     "name": "Chambre volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/0/0",
+     "name": "Séjour température mesurée",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/0/1",
+     "name": "Séjour consigne de base",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/0/2",
+     "name": "Séjour consigne actuelle",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/0/3",
+     "name": "Séjour grandeur de commande vanne",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/0/4",
+     "name": "Séjour mode HVAC",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "3/1/0",
+     "name": "Chambre température mesurée",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/1/1",
+     "name": "Chambre consigne de base",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/1/2",
+     "name": "Chambre consigne actuelle",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/1/3",
+     "name": "Chambre grandeur de commande vanne",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/1/4",
+     "name": "Chambre mode HVAC",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "3/2/0",
+     "name": "Salle d'eau température mesurée",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/2/1",
+     "name": "Salle d'eau consigne de base",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/2/2",
+     "name": "Salle d'eau consigne actuelle",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/2/3",
+     "name": "Salle d'eau grandeur de commande vanne",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/2/4",
+     "name": "Salle d'eau mode HVAC",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "4/0/0",
+     "name": "Prise commandée véranda ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "4/0/1",
+     "name": "Prise commandée véranda état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "4/0/2",
+     "name": "VMC salle d'eau ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "4/0/3",
+     "name": "VMC salle d'eau état",
+     "dpt": "DPST-1-1"
+    }
+   ]
+  },
+  {
+   "name": "SP4_Supervision_Ligne_1.4",
+   "source": "ETS (direct)",
+   "devices": [
+    {
+     "pa": "1.4.0",
+     "name": "Routeur IP - Coupleur ligne 1.4 Supervision",
+     "line_name": "Ligne 1.4 - Supervision et fonctions complementaires",
+     "room": "Tableau electrique",
+     "product": "MTN6500-0103",
+     "objects": []
+    },
+    {
+     "pa": "1.4.1",
+     "name": "Detecteur de presence DI - Sejour",
+     "line_name": "Ligne 1.4 - Supervision et fonctions complementaires",
+     "room": "Sejour",
+     "product": "MTN6300-0019",
+     "objects": [
+      {
+       "text": "Lux value report",
+       "func": "0....2000 lux",
+       "flags": "RT",
+       "send": "0/1/3",
+       "links": [
+        "0/1/3"
+       ]
+      },
+      {
+       "text": "Channel1 : Switching",
+       "func": "on/off",
+       "flags": "RT",
+       "send": "0/0/6",
+       "links": [
+        "0/0/6"
+       ]
+      }
+     ]
+    },
+    {
+     "pa": "1.4.2",
+     "name": "Actionneur encastre 1 voie + 3 entrees - Veranda / contacts",
+     "line_name": "Ligne 1.4 - Supervision et fonctions complementaires",
+     "room": "Veranda",
+     "product": "MTN6003-0011",
+     "objects": [
+      {
+       "text": "Commutation 1 (Prise commandee veranda) - Entrée",
+       "func": "Switching",
+       "flags": "WU",
+       "send": null,
+       "links": [
+        "4/0/0"
+       ]
+      },
+      {
+       "text": "Commutation 1 (Prise commandee veranda) - Sortie",
+       "func": "Switching feedback",
+       "flags": "RTU",
+       "send": "4/0/1",
+       "links": [
+        "4/0/1"
+       ]
+      },
+      {
+       "text": "Entrée 2 (Contact porte-fenetre sejour) - Sortie",
+       "func": "Switching",
+       "flags": "TU",
+       "send": "0/1/1",
+       "links": [
+        "0/1/1"
+       ]
+      },
+      {
+       "text": "Entrée 3 (Contact fenetre chambre) - Sortie",
+       "func": "Switching",
+       "flags": "TU",
+       "send": "0/1/2",
+       "links": [
+        "0/1/2"
+       ]
+      }
+     ]
+    },
+    {
+     "pa": "1.4.3",
+     "name": "Ecran tactile 4 pouces - Supervision Sejour",
+     "line_name": "Ligne 1.4 - Supervision et fonctions complementaires",
+     "room": "Sejour",
+     "product": "MTN6215-0410S",
+     "objects": [
+      {
+       "text": "Écran 1 Lum. Sejour",
+       "func": "Switch",
+       "flags": "T",
+       "send": "1/2/0",
+       "links": [
+        "1/2/0"
+       ]
+      },
+      {
+       "text": "Écran 1 Lum. Sejour",
+       "func": "Switch, status",
+       "flags": "WTU",
+       "send": "1/2/1",
+       "links": [
+        "1/2/1"
+       ]
+      },
+      {
+       "text": "Écran 1 Lum. Chambre",
+       "func": "Switch",
+       "flags": "T",
+       "send": "1/3/0",
+       "links": [
+        "1/3/0"
+       ]
+      },
+      {
+       "text": "Écran 1 Lum. Chambre",
+       "func": "Switch, status",
+       "flags": "WTU",
+       "send": "1/3/1",
+       "links": [
+        "1/3/1"
+       ]
+      },
+      {
+       "text": "Écran 1 Prise Veranda",
+       "func": "Switch",
+       "flags": "T",
+       "send": "4/0/0",
+       "links": [
+        "4/0/0"
+       ]
+      },
+      {
+       "text": "Écran 1 Prise Veranda",
+       "func": "Switch, status",
+       "flags": "WTU",
+       "send": "4/0/1",
+       "links": [
+        "4/0/1"
+       ]
+      },
+      {
+       "text": "Écran 1 Tous volets",
+       "func": "Switch",
+       "flags": "T",
+       "send": "0/0/2",
+       "links": [
+        "0/0/2"
+       ]
+      },
+      {
+       "text": "Écran 1 Tout eteint",
+       "func": "Output 1bit value",
+       "flags": "T",
+       "send": "0/0/1",
+       "links": [
+        "0/0/1"
+       ]
+      },
+      {
+       "text": "Écran 1 Lum. Cuisine",
+       "func": "Switch",
+       "flags": "T",
+       "send": "1/0/0",
+       "links": [
+        "1/0/0"
+       ]
+      },
+      {
+       "text": "Écran 1 Lum. Cuisine",
+       "func": "Switch, status",
+       "flags": "WTU",
+       "send": "1/0/1",
+       "links": [
+        "1/0/1"
+       ]
+      }
+     ]
+    },
+    {
+     "pa": "1.4.12",
+     "name": "Interface IP - Acces mise en service / maintenance",
+     "line_name": "Ligne 1.4 - Supervision et fonctions complementaires",
+     "room": "Tableau electrique",
+     "product": "MTN6502-0105",
+     "objects": []
+    }
+   ],
+   "gas": [
+    {
+     "ga": "0/0/1",
+     "name": "Tout éteint",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "0/0/2",
+     "name": "Tous volets Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "0/0/3",
+     "name": "Tous volets Stop",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "0/0/4",
+     "name": "Scène maison (Arrivée/Départ/Nuit)",
+     "dpt": "DPST-17-1"
+    },
+    {
+     "ga": "0/0/5",
+     "name": "Mode HVAC maison",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "0/0/6",
+     "name": "Présence séjour",
+     "dpt": "DPST-1-18"
+    },
+    {
+     "ga": "0/1/1",
+     "name": "Contact porte-fenêtre séjour",
+     "dpt": "DPST-1-19"
+    },
+    {
+     "ga": "0/1/2",
+     "name": "Contact fenêtre chambre",
+     "dpt": "DPST-1-19"
+    },
+    {
+     "ga": "0/1/3",
+     "name": "Luminosité séjour",
+     "dpt": "DPST-9-4"
+    },
+    {
+     "ga": "1/0/0",
+     "name": "Cuisine plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/0/1",
+     "name": "Cuisine plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/0/2",
+     "name": "Cuisine plan de travail ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/0/3",
+     "name": "Cuisine plan de travail état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/0",
+     "name": "Toilettes plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/1",
+     "name": "Toilettes plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/2",
+     "name": "Toilettes miroir ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/1/3",
+     "name": "Toilettes miroir état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/0",
+     "name": "Séjour plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/1",
+     "name": "Séjour plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/2",
+     "name": "Séjour plafonnier variation",
+     "dpt": "DPST-3-7"
+    },
+    {
+     "ga": "1/2/3",
+     "name": "Séjour plafonnier valeur %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/2/4",
+     "name": "Séjour plafonnier état valeur",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/2/5",
+     "name": "Séjour appliques ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/2/6",
+     "name": "Séjour appliques état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/0",
+     "name": "Chambre plafonnier ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/1",
+     "name": "Chambre plafonnier état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/2",
+     "name": "Chambre plafonnier variation",
+     "dpt": "DPST-3-7"
+    },
+    {
+     "ga": "1/3/3",
+     "name": "Chambre plafonnier valeur %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/3/4",
+     "name": "Chambre plafonnier état valeur",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "1/3/5",
+     "name": "Chambre chevets ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/3/6",
+     "name": "Chambre chevets état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/4/0",
+     "name": "Véranda éclairage extérieur ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "1/4/1",
+     "name": "Véranda éclairage extérieur état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "2/0/0",
+     "name": "Cuisine volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/0/1",
+     "name": "Cuisine volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/0/2",
+     "name": "Cuisine volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/0/3",
+     "name": "Cuisine volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/1/0",
+     "name": "Toilettes volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/1/1",
+     "name": "Toilettes volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/1/2",
+     "name": "Toilettes volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/1/3",
+     "name": "Toilettes volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/2/0",
+     "name": "Séjour Ouest volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/2/1",
+     "name": "Séjour Ouest volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/2/2",
+     "name": "Séjour Ouest volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/2/3",
+     "name": "Séjour Ouest volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/3/0",
+     "name": "Séjour Sud volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/3/1",
+     "name": "Séjour Sud volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/3/2",
+     "name": "Séjour Sud volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/3/3",
+     "name": "Séjour Sud volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/4/0",
+     "name": "Chambre volet Montée/Descente",
+     "dpt": "DPST-1-8"
+    },
+    {
+     "ga": "2/4/1",
+     "name": "Chambre volet Stop/Lamelles",
+     "dpt": "DPST-1-7"
+    },
+    {
+     "ga": "2/4/2",
+     "name": "Chambre volet position %",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "2/4/3",
+     "name": "Chambre volet état position",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/0/0",
+     "name": "Séjour température mesurée",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/0/1",
+     "name": "Séjour consigne de base",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/0/2",
+     "name": "Séjour consigne actuelle",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/0/3",
+     "name": "Séjour grandeur de commande vanne",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/0/4",
+     "name": "Séjour mode HVAC",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "3/1/0",
+     "name": "Chambre température mesurée",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/1/1",
+     "name": "Chambre consigne de base",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/1/2",
+     "name": "Chambre consigne actuelle",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/1/3",
+     "name": "Chambre grandeur de commande vanne",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/1/4",
+     "name": "Chambre mode HVAC",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "3/2/0",
+     "name": "Salle d'eau température mesurée",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/2/1",
+     "name": "Salle d'eau consigne de base",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/2/2",
+     "name": "Salle d'eau consigne actuelle",
+     "dpt": "DPST-9-1"
+    },
+    {
+     "ga": "3/2/3",
+     "name": "Salle d'eau grandeur de commande vanne",
+     "dpt": "DPST-5-1"
+    },
+    {
+     "ga": "3/2/4",
+     "name": "Salle d'eau mode HVAC",
+     "dpt": "DPST-20-102"
+    },
+    {
+     "ga": "4/0/0",
+     "name": "Prise commandée véranda ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "4/0/1",
+     "name": "Prise commandée véranda état",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "4/0/2",
+     "name": "VMC salle d'eau ON/OFF",
+     "dpt": "DPST-1-1"
+    },
+    {
+     "ga": "4/0/3",
+     "name": "VMC salle d'eau état",
+     "dpt": "DPST-1-1"
+    }
+   ]
+  }
+ ],
+ "origin": "ETS5 (magasin de projets, lecture directe)"
+}

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maison KNX Schneider</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><div class="logo" id="logo"></div><div><b>Maison KNX</b><small>Schneider Electric · ETS5</small></div></div>
+    <nav id="nav" aria-label="Sections"></nav>
+    <div class="side-box">
+      <h4>Mode de fonctionnement</h4>
+      <div class="seg" id="modeSeg" role="group" aria-label="Mode">
+        <button data-m="sim" aria-pressed="true">Simulation</button>
+        <button data-m="bus" aria-pressed="false">Bus KNX réel</button>
+      </div>
+      <p id="modeHint"></p>
+      <div class="sync" id="sync"><span id="syncText">Connexion…</span></div>
+    </div>
+  </aside>
+
+  <main>
+    <div class="top">
+      <div><h1 id="pageTitle">Maison</h1><p id="pageSub"></p></div>
+      <div class="top-r">
+        <div class="seg mobile-mode" id="modeSegM" role="group" aria-label="Mode"></div>
+        <div class="clock" title="Horloge de la simulation : 1 seconde réelle = 1 minute pour le chauffage">
+          <div><small>Horloge</small><br><b id="clock">06:00</b></div>
+          <button class="round sm" id="pause" title="Mettre le temps en pause" aria-label="Pause"></button>
+          <div class="seg" id="speedSeg" role="group" aria-label="Vitesse">
+            <button data-s="1">×1</button><button data-s="4">×4</button><button data-s="10">×10</button>
+          </div>
+          <button class="round sm" id="reset" title="Remettre la simulation à zéro" aria-label="Remettre à zéro"></button>
+        </div>
+      </div>
+    </div>
+    <div class="bus-banner" id="busBanner"></div>
+
+    <!-- MAISON -->
+    <section class="page" id="p-maison">
+      <div class="room-bar" id="roomBar"></div>
+      <div class="scenes" id="scenes"></div>
+      <div class="home-grid">
+        <div class="card view-card">
+          <div class="view-head">
+            <h3>Votre maison</h3><span id="viewNote"></span>
+            <div class="seg" id="viewSwitch" role="group" aria-label="Type de vue">
+              <button data-v="3d" aria-pressed="true">Vue 3D</button><button data-v="2d" aria-pressed="false">Plan 2D</button>
+            </div>
+          </div>
+          <div class="house-wrap"><div id="house"></div><div class="view-tools" id="viewTools"></div></div>
+          <div class="legend">
+            <span><i style="background:#FFC24A"></i>lumière allumée</span>
+            <span><i style="background:#5F6B80"></i>volet fermé</span>
+            <span><i style="background:var(--ember)"></i>radiateur qui chauffe</span>
+            <span><i style="background:var(--frost)"></i>fenêtre ouverte</span>
+            <span><i style="background:var(--sky);border-radius:50%"></i>présence</span>
+            <span id="view3dTools">Glissez pour tourner, molette pour zoomer, cliquez une pièce ou une lampe.</span>
+          </div>
+        </div>
+        <div class="room-panel" id="roomPanel"></div>
+      </div>
+    </section>
+
+    <!-- ACTIVITÉ -->
+    <section class="page" id="p-activite" hidden>
+      <div class="act-head">
+        <div class="card explain"><span class="ic sq" data-i="send"></span><div><b>1. Qui parle ?</b><p>L'appareil qui envoie le télégramme (un bouton, un capteur, vous…). Son adresse physique indique sa ligne.</p></div></div>
+        <div class="card explain"><span class="ic sq" data-i="bus"></span><div><b>2. Pour dire quoi ?</b><p>L'adresse de groupe (ex. 1/2/0) est la « fonction » visée, suivie de la valeur : ON, 50 %, 21 °C…</p></div></div>
+        <div class="card explain"><span class="ic sq" data-i="check"></span><div><b>3. Qui l'a reçu ?</b><p>Les appareils liés à cette adresse dans ETS. Le chemin montre les lignes traversées par les routeurs IP.</p></div></div>
+      </div>
+      <div class="toolbar">
+        <label class="search"><span class="ic" data-i="search"></span><input id="actSearch" placeholder="Rechercher une adresse, une pièce, un appareil…" aria-label="Rechercher"></label>
+        <label class="chk"><input type="checkbox" id="actStatus" checked> Masquer les retours d'état (moins de bruit)</label>
+        <span class="muted" style="margin-left:auto"><b id="actCount">0</b> télégrammes</span>
+        <button class="btn sm" id="actPause"></button>
+        <button class="btn sm" id="actClear">Effacer</button>
+      </div>
+      <div class="chips" id="actDom"></div>
+      <div class="feed" id="feed"></div>
+    </section>
+
+    <!-- COMMANDE -->
+    <section class="page" id="p-commande" hidden>
+      <div class="steps">
+        <div class="card step">
+          <div class="step-h"><span class="step-n">1</span><div><h3>Que voulez-vous commander ?</h3><small>Choisissez un domaine, puis une fonction (chaque fonction est une adresse de groupe).</small></div></div>
+          <div class="dom-tabs" id="cmdDom"></div>
+          <div class="toolbar">
+            <label class="search"><span class="ic" data-i="search"></span><input id="cmdSearch" placeholder="ou recherchez : « volet chambre », « 3/1/1 »…" aria-label="Rechercher une fonction"></label>
+            <label class="chk"><input type="checkbox" id="cmdStatus"> Afficher aussi les retours d'état</label>
+          </div>
+          <div class="fn-list" id="cmdList"></div>
+        </div>
+        <div class="col">
+          <div class="card step">
+            <div class="step-h"><span class="step-n">2</span><div><h3>Quelle valeur ?</h3><small>Les choix possibles dépendent du type de la fonction.</small></div></div>
+            <div id="cmdValue"></div>
+          </div>
+          <div class="card step">
+            <div class="step-h"><span class="step-n">3</span><div><h3>Vérifiez et envoyez</h3><small>Le trajet du télégramme et les appareils qui vont réagir.</small></div></div>
+            <div id="cmdPreview"></div>
+            <div class="send-row"><button class="btn primary" id="cmdSend" disabled><span class="ic" data-i="send"></span>Envoyer le télégramme</button></div>
+            <div id="cmdResult"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTALLATION -->
+    <section class="page" id="p-installation" hidden><div id="install"></div></section>
+
+    <!-- VÉRIFICATION -->
+    <section class="page" id="p-verification" hidden>
+      <div class="stats" id="chkSum"></div>
+      <div class="legend-cards">
+        <div class="card explain"><span class="ic sq ok" data-i="check"></span><div><b>OK</b><p>L'adresse a au moins un émetteur et un récepteur : l'ordre arrive bien quelque part.</p></div></div>
+        <div class="card explain"><span class="ic sq" data-i="info"></span><div><b>Visualisation ou réserve</b><p>Retour d'état lu par l'écran ou ETS, commande envoyée depuis cette interface, ou adresse prévue pour plus tard. C'est normal.</p></div></div>
+        <div class="card explain"><span class="ic sq bad" data-i="warn"></span><div><b>Avertissement</b><p>Une commande sans émetteur ou sans récepteur : une liaison manque probablement dans ETS.</p></div></div>
+      </div>
+      <div class="chips" id="chkFilter">
+        <button data-l="all">Toutes</button><button data-l="ok">OK</button><button data-l="info">Visualisation / réserve</button><button data-l="warn">Avertissements</button>
+      </div>
+      <div id="chkList"></div>
+    </section>
+
+    <!-- TESTS -->
+    <section class="page" id="p-tests" hidden>
+      <div class="toolbar">
+        <button class="btn primary" id="testAll"><span class="ic" data-i="play"></span>Lancer tous les tests</button>
+        <span class="muted">Les tests accélèrent l'horloge (×4) pendant leur exécution et modifient l'état de la simulation.</span>
+      </div>
+      <p class="help" id="testsBus" hidden><span class="ic" data-i="warn"></span>Les tests ne fonctionnent qu'en mode Simulation (ils actionnent des capteurs simulés).</p>
+      <div class="tests" id="tests"></div>
+    </section>
+
+    <!-- AIDE -->
+    <section class="page" id="p-aide" hidden>
+      <div class="help-grid">
+        <article class="card help-card"><header><span class="ic sq" data-i="home"></span><h3>Utiliser la maison</h3></header>
+          <ol><li>Touchez une pièce (en haut, ou directement sur la maison 3D).</li><li>À droite apparaissent ses lumières, volets, chauffage et capteurs.</li><li>Les boutons de scène commandent toute la maison d'un coup.</li></ol>
+          <p>Dans la vue 3D : glissez pour tourner, molette pour zoomer, cliquez une lampe pour l'allumer. Le « Plan 2D » montre la même chose vue de dessus.</p></article>
+        <article class="card help-card"><header><span class="ic sq" data-i="sliders"></span><h3>Simulation ou bus réel ?</h3></header>
+          <p><b>Simulation</b> : le PC imite les 19 appareils à partir de leurs liaisons ETS. Idéal pour tester sans matériel.</p>
+          <p><b>Bus KNX réel</b> : le PC rejoint le réseau KNX/IP (multicast 224.0.23.12) comme un routeur de plus. Vos ordres partent sur la vraie installation et l'écran affiche ce que les vrais appareils envoient. Au passage en bus réel, l'interface demande leur état à tous les appareils ; un état reste « inconnu » si aucun appareil ne répond.</p>
+          <p><b>Tester sans matériel</b> : lancez aussi <b>Lancer_installation_virtuelle.bat</b>. Une fenêtre joue le rôle des 19 appareils sur le réseau ; tapez-y le numéro d'un bouton pour l'actionner.</p></article>
+        <article class="card help-card"><header><span class="ic sq" data-i="refresh"></span><h3>Synchronisation avec ETS</h3></header>
+          <p>L'interface lit directement les 4 sous-projets dans ETS5. Modifiez un projet dans ETS puis <b>fermez-le</b> (ETS enregistre à ce moment-là) : 2 à 3 secondes plus tard l'interface se recharge et affiche ce qui a changé, sans perdre l'état des lampes et des volets.</p></article>
+        <article class="card help-card"><header><span class="ic sq" data-i="cpu"></span><h3>Pourquoi 4 sous-projets ?</h3></header>
+          <p>La version Demo d'ETS5 limite chaque projet à 5 participants. L'installation est donc découpée par fonction : SP1 Éclairage (ligne 1.1), SP2 Volets (1.2), SP3 Chauffage (1.3), SP4 Supervision (1.4). Les 4 projets partagent le même plan de 72 adresses de groupe et communiquent par leurs routeurs IP.</p></article>
+        <article class="card help-card"><header><span class="ic sq" data-i="info"></span><h3>Vocabulaire KNX</h3></header>
+          <dl>
+            <dt>Adresse physique (ex. 1.1.12)</dt><dd>L'identité d'un appareil : zone 1, ligne 1, appareil 12.</dd>
+            <dt>Adresse de groupe (ex. 1/2/0)</dt><dd>Une fonction de la maison : « plafonnier du séjour ON/OFF ». Plusieurs appareils peuvent l'écouter.</dd>
+            <dt>Télégramme</dt><dd>Un message sur le bus : « adresse 1/2/0 = ON ».</dd>
+            <dt>Objet de communication</dt><dd>Une entrée ou sortie logicielle d'un appareil, liée dans ETS à des adresses de groupe.</dd>
+            <dt>DPT (type de donnée)</dt><dd>Le format de la valeur : marche/arrêt, pourcentage, température…</dd>
+            <dt>Routeur IP</dt><dd>Relie une ligne KNX au réseau Ethernet et filtre les télégrammes.</dd>
+          </dl></article>
+        <article class="card help-card"><header><span class="ic sq" data-i="flame"></span><h3>Le chauffage en bref</h3></header>
+          <p>Chaque bouton Pro T mesure la température. Le contrôleur de vannes contient les régulateurs : il compare la température à la consigne et ouvre la vanne du radiateur (0 à 100 %).</p>
+          <ul><li>Confort = consigne, Veille = −2 °C, Nuit = −4 °C, Hors-gel = 7 °C.</li><li>Fenêtre ouverte : hors-gel automatique.</li><li>Présence au séjour : la veille repasse en confort.</li></ul></article>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="drawer" id="drawer" hidden><div class="drawer-in" role="dialog" aria-modal="true" aria-label="Détails de l'appareil">
+  <button class="round sm" id="drawerClose" aria-label="Fermer"></button><div id="drawerBody"></div>
+</div></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="donnees_projets.js"></script>
+<script src="moteur.js"></script>
+<script src="maison_geo.js"></script>
+<script src="vendor/three.min.js"></script>
+<script src="vue3d.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+﻿Adresse;Groupe principal;Groupe intermédiaire;Nom;DPT;Sous-projets
+0/0/1;Général;Commandes centrales;Tout éteint;1.1;SP1, SP4
+0/0/2;Général;Commandes centrales;Tous volets Montée/Descente;1.8;SP2, SP4
+0/0/3;Général;Commandes centrales;Tous volets Stop;1.7;SP2, SP4
+0/0/4;Général;Commandes centrales;Scène maison (Arrivée/Départ/Nuit);17.1;SP1, SP2, SP4
+0/0/5;Général;Commandes centrales;Mode HVAC maison;20.102;SP3, SP4
+0/0/6;Général;Commandes centrales;Présence séjour;1.18;SP3, SP4
+0/1/1;Général;Capteurs;Contact porte-fenêtre séjour;1.19;SP3, SP4
+0/1/2;Général;Capteurs;Contact fenêtre chambre;1.19;SP3, SP4
+0/1/3;Général;Capteurs;Luminosité séjour;9.4;SP4
+1/0/0;Éclairage;Cuisine;Cuisine plafonnier ON/OFF;1.1;SP1, SP4
+1/0/1;Éclairage;Cuisine;Cuisine plafonnier état;1.1;SP1, SP4
+1/0/2;Éclairage;Cuisine;Cuisine plan de travail ON/OFF;1.1;SP1
+1/0/3;Éclairage;Cuisine;Cuisine plan de travail état;1.1;SP1
+1/1/0;Éclairage;Toilettes;Toilettes plafonnier ON/OFF;1.1;SP1
+1/1/1;Éclairage;Toilettes;Toilettes plafonnier état;1.1;SP1, SP4
+1/1/2;Éclairage;Toilettes;Toilettes miroir ON/OFF;1.1;SP1
+1/1/3;Éclairage;Toilettes;Toilettes miroir état;1.1;SP1
+1/2/0;Éclairage;Séjour;Séjour plafonnier ON/OFF;1.1;SP1, SP4
+1/2/1;Éclairage;Séjour;Séjour plafonnier état;1.1;SP1, SP4
+1/2/2;Éclairage;Séjour;Séjour plafonnier variation;3.7;SP1
+1/2/3;Éclairage;Séjour;Séjour plafonnier valeur %;5.1;SP1, SP4
+1/2/4;Éclairage;Séjour;Séjour plafonnier état valeur;5.1;SP1, SP4
+1/2/5;Éclairage;Séjour;Séjour appliques ON/OFF;1.1;SP1, SP4
+1/2/6;Éclairage;Séjour;Séjour appliques état;1.1;SP1, SP4
+1/3/0;Éclairage;Chambre;Chambre plafonnier ON/OFF;1.1;SP1, SP4
+1/3/1;Éclairage;Chambre;Chambre plafonnier état;1.1;SP1, SP4
+1/3/2;Éclairage;Chambre;Chambre plafonnier variation;3.7;SP1
+1/3/3;Éclairage;Chambre;Chambre plafonnier valeur %;5.1;SP1, SP4
+1/3/4;Éclairage;Chambre;Chambre plafonnier état valeur;5.1;SP1, SP4
+1/3/5;Éclairage;Chambre;Chambre chevets ON/OFF;1.1;SP1
+1/3/6;Éclairage;Chambre;Chambre chevets état;1.1;SP1
+1/4/0;Éclairage;Véranda;Véranda éclairage extérieur ON/OFF;1.1;SP1, SP4
+1/4/1;Éclairage;Véranda;Véranda éclairage extérieur état;1.1;SP1, SP4
+2/0/0;Volets roulants;Cuisine;Cuisine volet Montée/Descente;1.8;SP2, SP4
+2/0/1;Volets roulants;Cuisine;Cuisine volet Stop/Lamelles;1.7;SP2, SP4
+2/0/2;Volets roulants;Cuisine;Cuisine volet position %;5.1;SP2, SP4
+2/0/3;Volets roulants;Cuisine;Cuisine volet état position;5.1;SP2, SP4
+2/1/0;Volets roulants;Toilettes;Toilettes volet Montée/Descente;1.8;SP2, SP4
+2/1/1;Volets roulants;Toilettes;Toilettes volet Stop/Lamelles;1.7;SP2, SP4
+2/1/2;Volets roulants;Toilettes;Toilettes volet position %;5.1;SP2, SP4
+2/1/3;Volets roulants;Toilettes;Toilettes volet état position;5.1;SP2, SP4
+2/2/0;Volets roulants;Séjour Ouest;Séjour Ouest volet Montée/Descente;1.8;SP2, SP4
+2/2/1;Volets roulants;Séjour Ouest;Séjour Ouest volet Stop/Lamelles;1.7;SP2, SP4
+2/2/2;Volets roulants;Séjour Ouest;Séjour Ouest volet position %;5.1;SP2, SP4
+2/2/3;Volets roulants;Séjour Ouest;Séjour Ouest volet état position;5.1;SP2, SP4
+2/3/0;Volets roulants;Séjour Sud;Séjour Sud volet Montée/Descente;1.8;SP2, SP4
+2/3/1;Volets roulants;Séjour Sud;Séjour Sud volet Stop/Lamelles;1.7;SP2, SP4
+2/3/2;Volets roulants;Séjour Sud;Séjour Sud volet position %;5.1;SP2, SP4
+2/3/3;Volets roulants;Séjour Sud;Séjour Sud volet état position;5.1;SP2, SP4
+2/4/0;Volets roulants;Chambre;Chambre volet Montée/Descente;1.8;SP2, SP4
+2/4/1;Volets roulants;Chambre;Chambre volet Stop/Lamelles;1.7;SP2, SP4
+2/4/2;Volets roulants;Chambre;Chambre volet position %;5.1;SP2, SP4
+2/4/3;Volets roulants;Chambre;Chambre volet état position;5.1;SP2, SP4
+3/0/0;Chauffage;Séjour;Séjour température mesurée;9.1;SP3, SP4
+3/0/1;Chauffage;Séjour;Séjour consigne de base;9.1;SP3, SP4
+3/0/2;Chauffage;Séjour;Séjour consigne actuelle;9.1;SP3, SP4
+3/0/3;Chauffage;Séjour;Séjour grandeur de commande vanne;5.1;SP3
+3/0/4;Chauffage;Séjour;Séjour mode HVAC;20.102;SP3, SP4
+3/1/0;Chauffage;Chambre;Chambre température mesurée;9.1;SP3, SP4
+3/1/1;Chauffage;Chambre;Chambre consigne de base;9.1;SP3, SP4
+3/1/2;Chauffage;Chambre;Chambre consigne actuelle;9.1;SP3, SP4
+3/1/3;Chauffage;Chambre;Chambre grandeur de commande vanne;5.1;SP3
+3/1/4;Chauffage;Chambre;Chambre mode HVAC;20.102;SP3, SP4
+3/2/0;Chauffage;Salle d'eau;Salle d'eau température mesurée;9.1;SP3, SP4
+3/2/1;Chauffage;Salle d'eau;Salle d'eau consigne de base;9.1;SP3, SP4
+3/2/2;Chauffage;Salle d'eau;Salle d'eau consigne actuelle;9.1;SP3, SP4
+3/2/3;Chauffage;Salle d'eau;Salle d'eau grandeur de commande vanne;5.1;SP3
+3/2/4;Chauffage;Salle d'eau;Salle d'eau mode HVAC;20.102;SP3, SP4
+4/0/0;Fonctions complémentaires;Véranda et ventilation;Prise commandée véranda ON/OFF;1.1;SP4
+4/0/1;Fonctions complémentaires;Véranda et ventilation;Prise commandée véranda état;1.1;SP4
+4/0/2;Fonctions complémentaires;Véranda et ventilation;VMC salle d'eau ON/OFF;1.1;SP2
+4/0/3;Fonctions complémentaires;Véranda et ventilation;VMC salle d'eau état;1.1;SP2

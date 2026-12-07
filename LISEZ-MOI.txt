@@ -1,0 +1,72 @@
+╔══════════════════════════════════════════════════════════════════╗
+║           PROJET KNX, MAISON SCHNEIDER ELECTRIC                ║
+║           Interface de simulation et supervision                 ║
+╚══════════════════════════════════════════════════════════════════╝
+
+PRÉREQUIS
+─────────
+1. ETS5 Demo (version 5.7.7 ou supérieure).
+2. Python 3.10 ou supérieur : nécessaire pour l'interface.
+   → Télécharger : https://www.python.org/downloads/
+   → Pendant l'installation, COCHER « Add Python to PATH ».
+3. Node.js (optionnel) : uniquement pour tester le mode « Bus KNX réel »
+   sans matériel physique.
+   → Télécharger : https://nodejs.org (version LTS)
+
+Aucune bibliothèque supplémentaire n'est nécessaire (pas de « pip install »).
+
+
+DÉMARRAGE RAPIDE
+────────────────
+1. Double-cliquez sur « Lancer_interface.bat ».
+   → Une fenêtre noire s'ouvre (le serveur, à laisser ouverte).
+   → Le navigateur s'ouvre sur http://localhost:8765.
+   → L'interface lit automatiquement les 4 sous-projets ETS.
+
+2. Si Windows demande d'autoriser Python sur le réseau : cliquer Autoriser.
+
+
+TESTER LE MODE « BUS KNX RÉEL » SANS MATÉRIEL
+──────────────────────────────────────────────
+1. Lancer « Lancer_interface.bat » (étape ci-dessus).
+2. Lancer « Lancer_installation_virtuelle.bat » (Node.js requis).
+   → Une 2e fenêtre s'ouvre : elle joue le rôle des 19 vrais appareils.
+3. Dans l'interface web, cliquer « Bus KNX réel ».
+4. Les commandes envoyées depuis l'interface passent par le réseau KNX/IP
+   et les appareils virtuels répondent.
+
+
+DÉMONSTRATION DEPUIS ETS (MONITEUR DE GROUPE)
+─────────────────────────────────────────────
+1. Lancer les deux .bat ci-dessus.
+2. ETS5 → bouton ETS → Bus → Interfaces → ligne 224.0.23.12 → Sélectionner.
+3. Moniteur de groupe → Démarrer.
+4. Dans l'interface web, cliquer « Bus KNX réel ».
+5. Dans ETS : adresse 1/0/0, valeur Activé, Écrire → la lampe de la cuisine
+   s'allume dans l'interface.
+
+
+CONTENU DU DOSSIER
+──────────────────
+  01_Catalogues_Schneider/   Catalogues .knxprod des appareils Schneider
+  02_Projets_ETS/            Les 4 sous-projets .knxproj (SP1 à SP4)
+  03_Plan_Adresses/          Plan d'adresses de groupe (CSV, XML, script)
+  04_Rapport/                Captures d'écran pour le rapport
+  05_Simulateur/             Interface web, moteur, serveur, vue 3D, tests
+  ÉNONCÉ DE PROJET.pdf       Cahier des charges du projet
+
+  Lancer_interface.bat               Lance l'interface web
+  Lancer_installation_virtuelle.bat  Lance l'installation virtuelle (optionnel)
+
+
+NOTES
+─────
+• L'interface fonctionne aussi en ouvrant directement
+  05_Simulateur/simulateur.html dans un navigateur (mode simulation seul,
+  sans synchronisation ETS ni bus réel).
+• Si le port 8765 est déjà utilisé, fermez la fenêtre du serveur précédent
+  ou ouvrez simplement http://localhost:8765 dans le navigateur.
+• Les sous-projets ETS sont lus depuis C:\ProgramData\KNX\ETS5\ProjectStore.
+  Pour que l'interface voie les projets, il faut les avoir ouverts au moins
+  une fois dans ETS5 sur cet ordinateur (ETS les copie dans ProjectStore).
+  Sinon, l'interface utilise les fichiers .knxproj du dossier 02_Projets_ETS.

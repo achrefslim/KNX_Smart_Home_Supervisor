@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GroupAddress-Export xmlns="http://knx.org/xml/ga-export/01">
+  <GroupRange Name="Général" RangeStart="1" RangeEnd="2047">
+    <GroupRange Name="Commandes centrales" RangeStart="1" RangeEnd="255">
+      <GroupAddress Name="Tout éteint" Address="0/0/1" DPTs="DPST-1-1" Description="Utilisée par SP1, SP4" />
+      <GroupAddress Name="Tous volets Montée/Descente" Address="0/0/2" DPTs="DPST-1-8" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Tous volets Stop" Address="0/0/3" DPTs="DPST-1-7" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Scène maison (Arrivée/Départ/Nuit)" Address="0/0/4" DPTs="DPST-17-1" Description="Utilisée par SP1, SP2, SP4" />
+      <GroupAddress Name="Mode HVAC maison" Address="0/0/5" DPTs="DPST-20-102" Description="Utilisée par SP3, SP4" />
+      <GroupAddress Name="Présence séjour" Address="0/0/6" DPTs="DPST-1-18" Description="Utilisée par SP3, SP4" />
+    </GroupRange>
+    <GroupRange Name="Capteurs" RangeStart="256" RangeEnd="511">
+      <GroupAddress Name="Contact porte-fenêtre séjour" Address="0/1/1" DPTs="DPST-1-19" Description="Utilisée par SP3, SP4" />
+      <GroupAddress Name="Contact fenêtre chambre" Address="0/1/2" DPTs="DPST-1-19" Description="Utilisée par SP3, SP4" />
+      <GroupAddress Name="Luminosité séjour" Address="0/1/3" DPTs="DPST-9-4" Description="Utilisée par SP4" />
+    </GroupRange>
+  </GroupRange>
+  <GroupRange Name="Éclairage" RangeStart="2048" RangeEnd="4095">
+    <GroupRange Name="Cuisine" RangeStart="2048" RangeEnd="2303">
+      <GroupAddress Name="Cuisine plafonnier ON/OFF" Address="1/0/0" DPTs="DPST-1-1" Description="Utilisée par SP1, SP4" />
+      <GroupAddress Name="Cuisine plafonnier état" Address="1/0/1" DPTs="DPST-1-1" Description="Utilisée par SP1, SP4" />
+      <GroupAddress Name="Cuisine plan de travail ON/OFF" Address="1/0/2" DPTs="DPST-1-1" Description="Utilisée par SP1" />
+      <GroupAddress Name="Cuisine plan de travail état" Address="1/0/3" DPTs="DPST-1-1" Description="Utilisée par SP1" />
+    </GroupRange>
+    <GroupRange Name="Toilettes" RangeStart="2304" RangeEnd="2559">
+      <GroupAddress Name="Toilettes plafonnier ON/OFF" Address="1/1/0" DPTs="DPST-1-1" Description="Utilisée par SP1" />
+      <GroupAddress Name="Toilettes plafonnier état" Address="1/1/1" DPTs="DPST-1-1" Description="Utilisée par SP1, SP4" />
+      <GroupAddress Name="Toilettes miroir ON/OFF" Address="1/1/2" DPTs="DPST-1-1" Description="Utilisée par SP1" />
+      <GroupAddress Name="Toilettes miroir état" Address="1/1/3" DPTs="DPST-1-1" Description="Utilisée par SP1" />
+    </GroupRange>
+    <GroupRange Name="Séjour" RangeStart="2560" RangeEnd="2815">
+      <GroupAddress Name="Séjour plafonnier ON/OFF" Address="1/2/0" DPTs="DPST-1-1" Description="Utilisée par SP1, SP4" />
+      <GroupAddress Name="Séjour plafonnier état" Address="1/2/1" DPTs="DPST-1-1" Description="Utilisée par SP1, SP4" />
+      <GroupAddress Name="Séjour plafonnier variation" Address="1/2/2" DPTs="DPST-3-7" Description="Utilisée par SP1" />
+      <GroupAddress Name="Séjour plafonnier valeur %" Address="1/2/3" DPTs="DPST-5-1" Description="Utilisée par SP1, SP4" />
+      <GroupAddress Name="Séjour plafonnier état valeur" Address="1/2/4" DPTs="DPST-5-1" Description="Utilisée par SP1, SP4" />
+      <GroupAddress Name="Séjour appliques ON/OFF" Address="1/2/5" DPTs="DPST-1-1" Description="Utilisée par SP1, SP4" />
+      <GroupAddress Name="Séjour appliques état" Address="1/2/6" DPTs="DPST-1-1" Description="Utilisée par SP1, SP4" />
+    </GroupRange>
+    <GroupRange Name="Chambre" RangeStart="2816" RangeEnd="3071">
+      <GroupAddress Name="Chambre plafonnier ON/OFF" Address="1/3/0" DPTs="DPST-1-1" Description="Utilisée par SP1, SP4" />
+      <GroupAddress Name="Chambre plafonnier état" Address="1/3/1" DPTs="DPST-1-1" Description="Utilisée par SP1, SP4" />
+      <GroupAddress Name="Chambre plafonnier variation" Address="1/3/2" DPTs="DPST-3-7" Description="Utilisée par SP1" />
+      <GroupAddress Name="Chambre plafonnier valeur %" Address="1/3/3" DPTs="DPST-5-1" Description="Utilisée par SP1, SP4" />
+      <GroupAddress Name="Chambre plafonnier état valeur" Address="1/3/4" DPTs="DPST-5-1" Description="Utilisée par SP1, SP4" />
+      <GroupAddress Name="Chambre chevets ON/OFF" Address="1/3/5" DPTs="DPST-1-1" Description="Utilisée par SP1" />
+      <GroupAddress Name="Chambre chevets état" Address="1/3/6" DPTs="DPST-1-1" Description="Utilisée par SP1" />
+    </GroupRange>
+    <GroupRange Name="Véranda" RangeStart="3072" RangeEnd="3327">
+      <GroupAddress Name="Véranda éclairage extérieur ON/OFF" Address="1/4/0" DPTs="DPST-1-1" Description="Utilisée par SP1, SP4" />
+      <GroupAddress Name="Véranda éclairage extérieur état" Address="1/4/1" DPTs="DPST-1-1" Description="Utilisée par SP1, SP4" />
+    </GroupRange>
+  </GroupRange>
+  <GroupRange Name="Volets roulants" RangeStart="4096" RangeEnd="6143">
+    <GroupRange Name="Cuisine" RangeStart="4096" RangeEnd="4351">
+      <GroupAddress Name="Cuisine volet Montée/Descente" Address="2/0/0" DPTs="DPST-1-8" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Cuisine volet Stop/Lamelles" Address="2/0/1" DPTs="DPST-1-7" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Cuisine volet position %" Address="2/0/2" DPTs="DPST-5-1" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Cuisine volet état position" Address="2/0/3" DPTs="DPST-5-1" Description="Utilisée par SP2, SP4" />
+    </GroupRange>
+    <GroupRange Name="Toilettes" RangeStart="4352" RangeEnd="4607">
+      <GroupAddress Name="Toilettes volet Montée/Descente" Address="2/1/0" DPTs="DPST-1-8" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Toilettes volet Stop/Lamelles" Address="2/1/1" DPTs="DPST-1-7" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Toilettes volet position %" Address="2/1/2" DPTs="DPST-5-1" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Toilettes volet état position" Address="2/1/3" DPTs="DPST-5-1" Description="Utilisée par SP2, SP4" />
+    </GroupRange>
+    <GroupRange Name="Séjour Ouest" RangeStart="4608" RangeEnd="4863">
+      <GroupAddress Name="Séjour Ouest volet Montée/Descente" Address="2/2/0" DPTs="DPST-1-8" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Séjour Ouest volet Stop/Lamelles" Address="2/2/1" DPTs="DPST-1-7" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Séjour Ouest volet position %" Address="2/2/2" DPTs="DPST-5-1" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Séjour Ouest volet état position" Address="2/2/3" DPTs="DPST-5-1" Description="Utilisée par SP2, SP4" />
+    </GroupRange>
+    <GroupRange Name="Séjour Sud" RangeStart="4864" RangeEnd="5119">
+      <GroupAddress Name="Séjour Sud volet Montée/Descente" Address="2/3/0" DPTs="DPST-1-8" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Séjour Sud volet Stop/Lamelles" Address="2/3/1" DPTs="DPST-1-7" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Séjour Sud volet position %" Address="2/3/2" DPTs="DPST-5-1" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Séjour Sud volet état position" Address="2/3/3" DPTs="DPST-5-1" Description="Utilisée par SP2, SP4" />
+    </GroupRange>
+    <GroupRange Name="Chambre" RangeStart="5120" RangeEnd="5375">
+      <GroupAddress Name="Chambre volet Montée/Descente" Address="2/4/0" DPTs="DPST-1-8" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Chambre volet Stop/Lamelles" Address="2/4/1" DPTs="DPST-1-7" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Chambre volet position %" Address="2/4/2" DPTs="DPST-5-1" Description="Utilisée par SP2, SP4" />
+      <GroupAddress Name="Chambre volet état position" Address="2/4/3" DPTs="DPST-5-1" Description="Utilisée par SP2, SP4" />
+    </GroupRange>
+  </GroupRange>
+  <GroupRange Name="Chauffage" RangeStart="6144" RangeEnd="8191">
+    <GroupRange Name="Séjour" RangeStart="6144" RangeEnd="6399">
+      <GroupAddress Name="Séjour température mesurée" Address="3/0/0" DPTs="DPST-9-1" Description="Utilisée par SP3, SP4" />
+      <GroupAddress Name="Séjour consigne de base" Address="3/0/1" DPTs="DPST-9-1" Description="Utilisée par SP3, SP4" />
+      <GroupAddress Name="Séjour consigne actuelle" Address="3/0/2" DPTs="DPST-9-1" Description="Utilisée par SP3, SP4" />
+      <GroupAddress Name="Séjour grandeur de commande vanne" Address="3/0/3" DPTs="DPST-5-1" Description="Utilisée par SP3" />
+      <GroupAddress Name="Séjour mode HVAC" Address="3/0/4" DPTs="DPST-20-102" Description="Utilisée par SP3, SP4" />
+    </GroupRange>
+    <GroupRange Name="Chambre" RangeStart="6400" RangeEnd="6655">
+      <GroupAddress Name="Chambre température mesurée" Address="3/1/0" DPTs="DPST-9-1" Description="Utilisée par SP3, SP4" />
+      <GroupAddress Name="Chambre consigne de base" Address="3/1/1" DPTs="DPST-9-1" Description="Utilisée par SP3, SP4" />
+      <GroupAddress Name="Chambre consigne actuelle" Address="3/1/2" DPTs="DPST-9-1" Description="Utilisée par SP3, SP4" />
+      <GroupAddress Name="Chambre grandeur de commande vanne" Address="3/1/3" DPTs="DPST-5-1" Description="Utilisée par SP3" />
+      <GroupAddress Name="Chambre mode HVAC" Address="3/1/4" DPTs="DPST-20-102" Description="Utilisée par SP3, SP4" />
+    </GroupRange>
+    <GroupRange Name="Salle d'eau" RangeStart="6656" RangeEnd="6911">
+      <GroupAddress Name="Salle d'eau température mesurée" Address="3/2/0" DPTs="DPST-9-1" Description="Utilisée par SP3, SP4" />
+      <GroupAddress Name="Salle d'eau consigne de base" Address="3/2/1" DPTs="DPST-9-1" Description="Utilisée par SP3, SP4" />
+      <GroupAddress Name="Salle d'eau consigne actuelle" Address="3/2/2" DPTs="DPST-9-1" Description="Utilisée par SP3, SP4" />
+      <GroupAddress Name="Salle d'eau grandeur de commande vanne" Address="3/2/3" DPTs="DPST-5-1" Description="Utilisée par SP3" />
+      <GroupAddress Name="Salle d'eau mode HVAC" Address="3/2/4" DPTs="DPST-20-102" Description="Utilisée par SP3, SP4" />
+    </GroupRange>
+  </GroupRange>
+  <GroupRange Name="Fonctions complémentaires" RangeStart="8192" RangeEnd="10239">
+    <GroupRange Name="Véranda et ventilation" RangeStart="8192" RangeEnd="8447">
+      <GroupAddress Name="Prise commandée véranda ON/OFF" Address="4/0/0" DPTs="DPST-1-1" Description="Utilisée par SP4" />
+      <GroupAddress Name="Prise commandée véranda état" Address="4/0/1" DPTs="DPST-1-1" Description="Utilisée par SP4" />
+      <GroupAddress Name="VMC salle d'eau ON/OFF" Address="4/0/2" DPTs="DPST-1-1" Description="Utilisée par SP2" />
+      <GroupAddress Name="VMC salle d'eau état" Address="4/0/3" DPTs="DPST-1-1" Description="Utilisée par SP2" />
+    </GroupRange>
+  </GroupRange>
+</GroupAddress-Export>
